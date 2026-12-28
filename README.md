@@ -17,7 +17,7 @@ Real-Time APIs: Production-ready APIs with FastAPI + WebSockets.
 Amazon E-Commerce Data Cleaning: Cleaned messy Amazon orders data and converted it into analysis-ready format.
 Shopify Store Sales Analysis, Shopify business report + Looker Studio Dashboard.                                                   
 
-📂 11+ End-to-End Repositories
+📂 9+ End-to-End Repositories
 💻 Female in Tech | Open to Freelance & Collaborations
 
 📧 Let's build your AI product together!
